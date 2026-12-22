@@ -1043,15 +1043,15 @@
         },
         {
             "name": "wp-plugin/breeze",
-            "version": "2.6.5",
+            "version": "2.6.9",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/breeze/",
-                "reference": "tags/2.6.5"
+                "reference": "tags/2.6.9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/breeze.2.6.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/breeze.2.6.9.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1069,19 +1069,19 @@
                 "issues": "https://wordpress.org/support/plugin/breeze",
                 "source": "https://plugins.svn.wordpress.org/breeze"
             },
-            "time": "2026-11-17T14:17:17+00:00"
+            "time": "2026-12-22T12:35:29+00:00"
         },
         {
             "name": "wp-plugin/redis-cache",
-            "version": "3.0.1",
+            "version": "3.1.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/redis-cache/",
-                "reference": "tags/3.0.1"
+                "reference": "tags/3.1.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.0.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/redis-cache.3.1.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1100,7 +1100,7 @@
                 "issues": "https://wordpress.org/support/plugin/redis-cache",
                 "source": "https://plugins.svn.wordpress.org/redis-cache"
             },
-            "time": "2026-11-16T21:46:30+00:00"
+            "time": "2026-12-09T18:10:35+00:00"
         },
         {
             "name": "wp-plugin/safe-svg",
@@ -1135,15 +1135,15 @@
         },
         {
             "name": "wp-plugin/wp-mail-smtp",
-            "version": "4.10.4",
+            "version": "4.11.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-mail-smtp/",
-                "reference": "tags/4.10.4"
+                "reference": "tags/4.11.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.10.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.11.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -1162,7 +1162,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-mail-smtp",
                 "source": "https://plugins.svn.wordpress.org/wp-mail-smtp"
             },
-            "time": "2026-11-11T14:07:11+00:00"
+            "time": "2026-12-10T09:20:35+00:00"
         },
         {
             "name": "wp-theme/twentytwentyfive",
